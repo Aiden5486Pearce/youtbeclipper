@@ -1,0 +1,298 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  background: #f5f7fa;
+  min-height: 100vh;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding: 1rem 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #1a1a2e;
+}
+
+.status {
+  padding: 0.5rem 1.5rem;
+  border-radius: 20px;
+  background: #007bff;
+  color: white;
+  font-size: 0.9rem;
+  text-transform: capitalize;
+  font-weight: 600;
+}
+
+.status.done {
+  background: #28a745;
+}
+
+.status.failed {
+  background: #dc3545;
+}
+
+/* Info Section */
+.info {
+  background: white;
+  padding: 1.5rem 2rem;
+  border-radius: 12px;
+  margin-bottom: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.info p {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.info strong {
+  color: #1a1a2e;
+}
+
+/* Summary Section */
+.summarySection {
+  margin-top: 2rem;
+  padding: 1.5rem 2rem;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.summaryHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.summaryHeader h2 {
+  margin: 0;
+  color: #1a1a2e;
+  font-size: 1.4rem;
+}
+
+.summaryButton {
+  padding: 0.6rem 1.5rem;
+  background: #6c5ce7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.summaryButton:hover:not(:disabled) {
+  background: #5a4bd1;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(108, 92, 231, 0.3);
+}
+
+.summaryButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.toggleButton {
+  padding: 0.6rem 1.5rem;
+  background: #6c757d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 600;
+  transition: all 0.2s;
+}
+
+.toggleButton:hover {
+  background: #5a6268;
+  transform: translateY(-1px);
+}
+
+.summaryContent {
+  margin-top: 1.5rem;
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+  position: relative;
+  border-left: 4px solid #6c5ce7;
+}
+
+.cachedBadge {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+  font-size: 0.7rem;
+  padding: 0.2rem 0.8rem;
+  background: #28a745;
+  color: white;
+  border-radius: 12px;
+  font-weight: 600;
+}
+
+.bulletPoints {
+  margin: 0.5rem 0;
+}
+
+.bulletPoint {
+  padding: 0.8rem 0;
+  border-bottom: 1px solid #e9ecef;
+  line-height: 1.6;
+  color: #2d3436;
+  font-size: 1rem;
+}
+
+.bulletPoint:last-child {
+  border-bottom: none;
+}
+
+.bulletPoint:hover {
+  background: #f1f3f5;
+  padding-left: 0.5rem;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.summaryMeta {
+  margin-top: 1rem;
+  font-size: 0.8rem;
+  color: #6c757d;
+  text-align: right;
+  padding-top: 0.5rem;
+  border-top: 1px solid #e9ecef;
+}
+
+.summaryWaiting {
+  color: #6c757d;
+  font-style: italic;
+  padding: 1rem 0;
+  margin: 0;
+}
+
+.error {
+  padding: 0.75rem 1rem;
+  background: #f8d7da;
+  color: #721c24;
+  border-radius: 8px;
+  margin: 1rem 0;
+  border: 1px solid #f5c6cb;
+}
+
+/* Clips Section */
+.clipsSection {
+  margin-top: 2rem;
+}
+
+.clipsSection h2 {
+  color: #1a1a2e;
+  font-size: 1.4rem;
+  margin-bottom: 1.5rem;
+}
+
+.clipsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.clipCard {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 12px;
+  border: 1px solid #e9ecef;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  transition: all 0.3s;
+}
+
+.clipCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.12);
+}
+
+.clipCard p {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.clipCard strong {
+  color: #1a1a2e;
+}
+
+.clipScore {
+  display: inline-block;
+  background: #ffd43b;
+  padding: 0.2rem 0.8rem;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  color: #1a1a2e;
+}
+
+.downloadLink {
+  display: inline-block;
+  margin-top: 0.8rem;
+  padding: 0.6rem 1.5rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  text-decoration: none;
+  border: none;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  width: 100%;
+  text-align: center;
+}
+
+.downloadLink:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(102, 126, 234, 0.4);
+}
+
+.downloadLink:active {
+  transform: translateY(0);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+    padding: 1rem;
+  }
+  
+  .clipsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .summaryHeader {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  
+  .summaryButton, .toggleButton {
+    width: 100%;
+  }
+}

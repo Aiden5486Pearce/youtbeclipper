@@ -1,0 +1,186 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.main {
+  flex: 1;
+  padding: 44px 56px;
+  max-width: 720px;
+}
+
+.header {
+  margin-bottom: 28px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 30px;
+  margin: 0 0 10px;
+  letter-spacing: -0.01em;
+  line-height: 1.15;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 14.5px;
+  line-height: 1.6;
+  margin: 0;
+  max-width: 52ch;
+}
+
+.error {
+  background: rgba(226, 85, 74, 0.12);
+  border: 1px solid var(--danger);
+  color: var(--danger);
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 7px;
+  margin-bottom: 20px;
+}
+
+.optionsRow {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 18px;
+  padding: 16px 18px;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 10px;
+}
+
+.optionGroup {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.optionLabel {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.radioGroup {
+  display: flex;
+  gap: 16px;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.checkboxOption {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--text);
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.urlForm {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.urlInput {
+  flex: 1;
+  background: var(--surface);
+  border: 1px solid var(--hairline);
+  border-radius: 7px;
+  padding: 12px 14px;
+  color: var(--text);
+  font-size: 14px;
+}
+
+.urlInput:focus {
+  border-color: var(--accent);
+}
+
+.submitButton {
+  background: var(--accent);
+  border: none;
+  border-radius: 7px;
+  color: #17110d;
+  font-weight: 700;
+  font-size: 13.5px;
+  padding: 12px 22px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.submitButton:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.submitButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.divider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 20px 0;
+  color: var(--text-muted);
+  font-size: 12px;
+  font-family: var(--font-mono);
+}
+
+.divider::before,
+.divider::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--hairline);
+}
+
+.uploadLabel {
+  display: block;
+  text-align: center;
+  border: 1px dashed var(--hairline);
+  border-radius: 10px;
+  padding: 20px;
+  font-size: 13.5px;
+  color: var(--text-muted);
+  cursor: pointer;
+  margin-bottom: 40px;
+  transition: border-color 0.15s ease, color 0.15s ease;
+}
+
+.uploadLabel:hover {
+  border-color: var(--accent-dim);
+  color: var(--text);
+}
+
+.hiddenInput {
+  display: none;
+}
+
+.jobsHeading {
+  font-family: var(--font-display);
+  font-size: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  margin: 0 0 18px;
+}
+
+.mutedNote {
+  color: var(--text-muted);
+  font-size: 13.5px;
+}

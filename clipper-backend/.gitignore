@@ -1,0 +1,13 @@
+node_modules/
+.env
+models/*.bin
+storage/videos/*
+storage/audio/*
+storage/clips/*
+storage/uploads/*
+storage/captions/*
+storage/tracking/*
+!storage/videos/.gitkeep
+!storage/audio/.gitkeep
+!storage/clips/.gitkeep
+!storage/uploads/.gitkeep

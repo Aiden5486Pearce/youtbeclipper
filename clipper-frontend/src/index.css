@@ -1,0 +1,66 @@
+:root {
+  /* Color tokens - warm near-black "editing room", one hot accent */
+  --bg: #15130f;
+  --surface: #1e1b16;
+  --surface-raised: #262219;
+  --hairline: #343025;
+  --text: #f0ece4;
+  --text-muted: #948c7d;
+  --accent: #ff5a36; /* record/tally-light red-orange */
+  --accent-dim: #4a2318;
+  --success: #6bb583;
+  --danger: #e2554a;
+
+  --font-display: 'Archivo Black', 'Inter', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+::selection {
+  background: var(--accent-dim);
+  color: var(--text);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    transition-duration: 0.001ms !important;
+  }
+}
